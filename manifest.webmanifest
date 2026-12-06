@@ -1,0 +1,16 @@
+{
+  "name": "アプリエ for micro:bit",
+  "short_name": "アプリエ micro:bit",
+  "description": "micro:bit（V2／V1）とUSBシリアルでつないで動くアプリの構想・作成・修正・理解を支援するツール",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7eee7",
+  "theme_color": "#f7eee7",
+  "icons": [
+    {
+      "src": "microbit.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
